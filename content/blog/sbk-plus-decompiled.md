@@ -3,7 +3,7 @@ title = "Decompiling My First PlayStation Game"
 date = "2026-11-29T08:52:34-08:00"
 description = "What I learned decompiling Snowboard Kids Plus for the PlayStation."
 tags = []
-images = ["sbk-version-comparison-social.png"]
+images = ["sbk-plus-social.png"]
 draft = true
 +++
 
