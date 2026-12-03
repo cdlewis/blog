@@ -3,7 +3,8 @@ title = "Decompiling My First PlayStation Game"
 date = "2026-11-29T08:52:34-08:00"
 description = "What I learned decompiling Snowboard Kids Plus for the PlayStation."
 tags = []
-images = ["matches-by-model.svg"]
+images = ["sbk-version-comparison-social.png"]
+draft = true
 +++
 
 I'm very pleased to announce that _Snowboard Kids Plus_ is now 100% decompiled!
