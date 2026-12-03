@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="252" viewBox="0 0 720 252" role="img" aria-labelledby="title desc">
+  <title id="title">MIPS global addressing with and without small data</title>
+  <desc id="desc">Absolute addressing uses two instructions. GP-relative addressing uses one instruction with a signed 16-bit offset from the global pointer into a 64 KiB window.</desc>
+  <rect x="1" y="1" width="718" height="250" rx="8" fill="#fff" stroke="#ccc"/>
+  <g font-family="system-ui,sans-serif" fill="#222">
+    <text x="20" y="31" font-size="17" font-weight="600">Absolute address</text>
+    <text x="375" y="31" font-size="17" font-weight="600">Small data ($gp-relative)</text>
+    <rect x="20" y="43" width="325" height="75" rx="5" fill="#f1f3f5"/>
+    <rect x="375" y="43" width="325" height="75" rx="5" fill="#e5f2e7"/>
+    <g font-family="monospace" font-size="15">
+      <text x="33" y="70">lui  $t0, %hi(counter)</text>
+      <text x="33" y="93">lw   $v0, %lo(counter)($t0)</text>
+      <text x="388" y="70">lw   $v0, %gp_rel(counter)($gp)</text>
+    </g>
+    <text x="20" y="138" font-size="14">2 instructions · 8 bytes</text>
+    <text x="375" y="138" font-size="14">1 instruction · 4 bytes</text>
+    <rect x="375" y="169" width="325" height="39" rx="3" fill="#e5f2e7" stroke="#638a66"/>
+    <path d="M537.5 158 V217" stroke="#445b47" stroke-width="2"/>
+    <path d="M617 169 V208" stroke="#306a39" stroke-width="3"/>
+    <text x="537.5" y="154" text-anchor="middle" font-size="13">$gp</text>
+    <text x="617" y="193" dx="8" font-size="13">counter</text>
+    <text x="375" y="230" font-size="12">−32 KiB</text>
+    <text x="700" y="230" text-anchor="end" font-size="12">+32 KiB − 1</text>
+    <text x="20" y="183" font-size="14">The first instruction forms</text>
+    <text x="20" y="203" font-size="14">the base for the second.</text>
+    <text x="20" y="230" font-size="12" fill="#555">Illustrative loads; scheduling omitted.</text>
+  </g>
+</svg>
