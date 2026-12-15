@@ -1,10 +1,9 @@
 +++
 title = "Decompiling My First PlayStation Game"
-date = "2026-11-29T08:52:34-08:00"
+date = "2026-12-15T08:48:34-08:00"
 description = "Decompiling Snowboard Kids Plus to byte-for-byte matching C, with lessons in MIPS addressing, PlayStation compiler behaviour, and AI-assisted matching"
 tags = []
 images = ["sbk-plus-social.png"]
-draft = true
 +++
 
 I'm very pleased to announce that _Snowboard Kids Plus_ is now 100% decompiled!
